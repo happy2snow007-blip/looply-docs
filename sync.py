@@ -46,6 +46,19 @@ def markdown_view_href(href):
 #           keywords（用于命令行筛选匹配）、artifacts（用于版本检测的产物配置）
 
 MODULES = {
+    'authentication_report': {
+        'name': '鉴定报告',
+        'default_source': '/Users/zz/Documents/Looply/outputs/鉴定报告-文档中心',
+        'target': 'docs-鉴定报告',
+        'keywords': ['鉴定报告', 'authentication_report'],
+        'config_key': None,
+        'sidebar_group': 'C端卖场',
+        'artifacts': {
+            'prd': {'subdir': 'PRD', 'pattern': r'looply-鉴定报告-PRD-v(.+?)\.md'},
+            'prototype': {'subdir': '原型', 'pattern': r'looply-鉴定报告-Demo-v(.+?)\.html'},
+            'delivery': {'subdir': '.', 'pattern': r'鉴定报告-交付开发 V(.+?)\.zip'},
+        },
+    },
     'login': {
         'name': '登录注册',
         'default_source': '$HOME/Desktop/海外业务/登录注册',
