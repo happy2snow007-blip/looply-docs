@@ -51,6 +51,14 @@ MODULES = {
         'default_source': '/Users/zz/Documents/Looply/outputs/鉴定报告-文档中心',
         'target': 'docs-鉴定报告',
         'keywords': ['鉴定报告', 'authentication_report'],
+        'static_docs': [
+            {'source_subdir': '原型/auth-report-vendor', 'subdir': '原型/auth-report-vendor', 'filename': 'react.min.js'},
+            {'source_subdir': '原型/auth-report-vendor', 'subdir': '原型/auth-report-vendor', 'filename': 'react-dom.min.js'},
+            {'source_subdir': '原型/auth-report-vendor', 'subdir': '原型/auth-report-vendor', 'filename': 'dayjs.min.js'},
+            {'source_subdir': '原型/auth-report-vendor', 'subdir': '原型/auth-report-vendor', 'filename': 'antd.min.js'},
+            {'source_subdir': '原型/auth-report-vendor', 'subdir': '原型/auth-report-vendor', 'filename': 'icons.min.js'},
+            {'source_subdir': '原型/auth-report-vendor', 'subdir': '原型/auth-report-vendor', 'filename': 'babel.min.js'},
+        ],
         'config_key': None,
         'sidebar_group': 'C端卖场',
         'artifacts': {
