@@ -29,6 +29,25 @@
       fetch(file,{cache:'no-store'}).then(function(response){if(!response.ok)throw new Error(response.status);return response.text()}).then(function(md){
         if(typeof marked==='undefined')throw new Error('Markdown renderer unavailable');
         article.innerHTML=marked.parse(md);
+        // Resolve attachments relative to the Markdown file, not this reader.
+        var documentUrl=new URL(file,location.href);
+        var siteRoot=new URL('./',location.href);
+        article.querySelectorAll('a[href]').forEach(function(link){
+          var href=link.getAttribute('href');
+          if(!href||href.charAt(0)==='#')return;
+          var target=new URL(href,documentUrl);
+          if(target.origin===siteRoot.origin&&target.pathname.startsWith(siteRoot.pathname)&&/\.md$/i.test(target.pathname)&&!link.hasAttribute('download')){
+            var reader=new URL('markdown-viewer.html',siteRoot);
+            reader.searchParams.set('file',decodeURIComponent(target.pathname.slice(siteRoot.pathname.length)));
+            reader.hash=target.hash;
+            link.href=reader.href;
+          }else{
+            link.href=target.href;
+          }
+        });
+        article.querySelectorAll('img[src]').forEach(function(img){
+          img.src=new URL(img.getAttribute('src'),documentUrl).href;
+        });
         var first=article.querySelector('h1');
         var title=first?first.textContent:file.split('/').pop().replace(/\.md$/i,'');
         document.title=title+' - Looply';document.getElementById('title').textContent=title;
