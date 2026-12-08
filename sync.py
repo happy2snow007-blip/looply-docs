@@ -52,6 +52,7 @@ MODULES = {
         'target': 'docs-鉴定报告',
         'keywords': ['鉴定报告', 'authentication_report'],
         'static_docs': [
+            {'source_subdir': 'PRD', 'subdir': 'PRD', 'filename': 'looply-鉴定报告-三语正文与类目映射-v1.0.xlsx'},
             {'source_subdir': '原型/auth-report-vendor', 'subdir': '原型/auth-report-vendor', 'filename': 'react.min.js'},
             {'source_subdir': '原型/auth-report-vendor', 'subdir': '原型/auth-report-vendor', 'filename': 'react-dom.min.js'},
             {'source_subdir': '原型/auth-report-vendor', 'subdir': '原型/auth-report-vendor', 'filename': 'dayjs.min.js'},

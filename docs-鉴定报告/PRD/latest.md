@@ -181,7 +181,7 @@ Logo 点击进入当前 locale 的官网首页 `/{locale}`。语言入口显示�
 
 标题为 `About This Authentication`，PC 与移动端展示相同内容：
 
-1. 按商品三级类目 ID 匹配模板编号，再读取对应语言的品类正文。沿用领导版 66 个三级类目、17 组模板，具体映射与英语文案见[类目映射与鉴定正文](looply-鉴定报告-类目映射与鉴定正文.md)。A06–A09 在原文末尾追加适用贵金属珠宝的检查说明，其余组完整保留领导原文。
+1. 按商品三级类目 ID 匹配模板编号，再读取对应语言的品类正文。沿用领导版 66 个三级类目、17 组模板，完整类目映射及中／英／西正文统一取用[三语正文与类目映射 Excel](looply-鉴定报告-三语正文与类目映射-v1.0.xlsx)；中文供内部核对，消费者本期仍支持英语和西语。A06–A09 在原文末尾追加适用贵金属珠宝的检查说明，其余组完整保留领导原文。
 2. 统一适用范围说明：`The authentication result applies to the specific item identified and photographed in this report.`
 3. `Learn how Looply authenticates ↗` 跳转当前 locale 的官网鉴定介绍页 `/{locale}/authenticity`。
 
@@ -383,7 +383,7 @@ Product photographs 缩略图与放大浏览使用同一筛选后的图片范围
 |---|---|
 | 当前消费者移动端 UI | [Figma 1650:886](https://www.figma.com/design/iKgc3kL68EZtUoMCrVp6X6?node-id=1650-886) |
 | 消费者移动端交互演示 | [消费者 Demo](../原型/looply-authentication-certificate-consumer-demo-v1.html) |
-| 鉴定正文及映射 | [正文附件](looply-鉴定报告-类目映射与鉴定正文.md) |
+| 鉴定正文及映射（开发取用） | [三语正文与类目映射 Excel](looply-鉴定报告-三语正文与类目映射-v1.0.xlsx) |
 | 鉴定团队原文对照稿 | [确认稿](../原型/鉴定模板-17组完整文案-鉴定团队确认稿-2026-12-07.html) |
 | 仓库绑定工作台交互参考 | [工作台](../原型/looply-authentication-report-workbench-prototype-v1.html) |
 | 绑定记录交互参考 | [绑定记录](../原型/looply-authentication-qr-list-prototype-v1.html) |
